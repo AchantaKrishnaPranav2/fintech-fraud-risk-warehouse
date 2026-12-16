@@ -1,0 +1,4 @@
+spend_zscore_tier,total_txns,fraud_txns,fraud_rate_pct
+"3+ Sigma Anomaly",18748,3180,16.96
+"2-3 Sigma Elevated",8661,875,10.10
+"Within Normal Spend",1269266,3451,0.27

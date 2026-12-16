@@ -1,0 +1,4 @@
+distance_band,total_txns,fraud_rate_pct,fraud_loss_usd
+"25-60 mi (Regional)",772331,0.583,2383204.25
+"60+ mi (Out-of-Area)",352535,0.582,1101023.21
+"0-25 mi (Local)",171809,0.554,503861.15

@@ -1,0 +1,43 @@
+category,merchant_name,total_txns,fraud_txns,fraud_loss_usd,category_loss_rank
+entertainment,"Nicolas, Hills and McGlynn",1984,10,5102.66,1
+entertainment,"Abshire PLC",1895,9,4602.36,2
+entertainment,"Effertz LLC",1824,9,4311.37,3
+food_dining,"Kilback LLC",1872,7,829.22,1
+food_dining,"Kutch, Steuber and Gerhold",1827,6,730.33,2
+food_dining,"Graham, Hegmann and Hammes",1896,5,649.88,3
+gas_transport,Prohaska-Murray,2679,22,278.16,1
+gas_transport,Heller-Langosh,2541,16,246.24,2
+gas_transport,"Parisian and Sons",2637,17,230.33,3
+grocery_net,"Swift, Bradtke and Marquardt",898,7,94.37,1
+grocery_net,"Roob LLC",952,6,71.63,2
+grocery_net,Kutch-Hegmann,925,6,64.90,3
+grocery_pos,"Rau and Sons",2490,49,15299.76,1
+grocery_pos,Vandervort-Funk,2474,47,14973.76,2
+grocery_pos,"Doyle Ltd",2558,47,14807.91,3
+health_fitness,"Ratke and Sons",1723,7,143.92,1
+health_fitness,"Runte, Green and Emard",1667,6,123.56,2
+health_fitness,Ziemann-Waters,1695,6,112.29,3
+home,"Moore, Williamson and Emmerich",2456,8,2189.91,1
+home,Altenwerth-Kilback,2503,8,2033.38,2
+home,"Champlin and Sons",2345,7,1818.34,3
+kids_pets,"Larkin Ltd",2244,9,176.09,1
+kids_pets,Hammes-Beatty,2194,8,170.77,2
+kids_pets,"Fahey Inc",2239,9,159.43,3
+misc_net,"Herman, Treutel and Dickens",1300,33,26069.11,1
+misc_net,"Brown PLC",1176,26,21170.77,2
+misc_net,"Tillman, Fritsch and Schmitt",1307,25,19800.35,3
+misc_pos,Spencer-Runolfsson,1590,7,3384.02,1
+misc_pos,"Turner, Ruecker and Parisian",1529,7,2952.72,2
+misc_pos,"Boehm, Predovic and Reinger",1554,7,2556.13,3
+personal_care,Yost-Rogahn,1872,7,239.50,1
+personal_care,"Bradtke, Torp and Bahringer",1857,7,222.86,2
+personal_care,"Crooks and Sons",1844,8,220.71,3
+shopping_net,Kozey-Boehm,1866,48,48189.98,1
+shopping_net,"Cormier LLC",1959,45,44845.95,2
+shopping_net,"Jast Ltd",1953,42,42560.34,3
+shopping_pos,"Quitzon, Green and Bashirian",2391,25,22250.84,1
+shopping_pos,Stoltenberg-Beatty,2434,26,21544.10,2
+shopping_pos,"Kuhn LLC",2288,24,21406.03,3
+travel,"Kovacek Ltd",825,9,87.07,1
+travel,"Tromp Group",785,6,56.91,2
+travel,"Champlin, Rolfson and Connelly",800,5,49.11,3
